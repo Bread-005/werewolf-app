@@ -1,4 +1,4 @@
-import {speak, waitCycle} from "../main.js";
+import {speak, waitCycle} from "../index.js";
 import {storage} from "../storage.js";
 import {consumeAlienExchangeDecision} from "./oracle.js";
 

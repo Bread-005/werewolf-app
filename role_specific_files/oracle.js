@@ -1,4 +1,4 @@
-import {sleep, speak, waitCycle} from "../main.js";
+import {sleep, speak, waitCycle} from "../index.js";
 import {storage, buildWeightedActionPool} from "../storage.js";
 
 let selectedAnswer = null;

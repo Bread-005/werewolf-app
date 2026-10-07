@@ -1,4 +1,4 @@
-import {getGermanName, sleep, speak, voicePath, roleVoiceName} from "../main.js";
+import {getGermanName, sleep, speak, voicePath, roleVoiceName} from "../index.js";
 import {storage} from "../storage.js";
 
 let selectedRole = null;

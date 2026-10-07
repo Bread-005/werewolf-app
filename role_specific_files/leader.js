@@ -1,4 +1,4 @@
-import {speak} from "../main.js";
+import {speak} from "../index.js";
 import {storage} from "../storage.js";
 
 async function leaderAction(nightPhaseText) {

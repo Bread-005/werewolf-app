@@ -1,4 +1,4 @@
-import {speak, waitCycle, voicePath} from "../main.js";
+import {speak, waitCycle, voicePath} from "../index.js";
 import {storage} from "../storage.js";
 
 async function cowAction(phase, nightPhaseImage, nightPhaseText) {

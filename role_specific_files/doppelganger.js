@@ -1,4 +1,4 @@
-import {allPhases, getGermanName, sleep, speak, waitCycle, voicePath, roleVoiceName, speakText} from "../main.js";
+import {allPhases, getGermanName, sleep, speak, waitCycle, voicePath, roleVoiceName, speakText} from "../index.js";
 import {storage, buildWeightedActionPool} from "../storage.js";
 import {oracleQuestionEvaluation, renderOraclePicker} from "./oracle.js";
 
